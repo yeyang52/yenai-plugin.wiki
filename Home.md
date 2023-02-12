@@ -1,1 +1,13 @@
-Yenai-plugin是[Yunzai-Bot](https://gitee.com/Le-niao/Yunzai-Bot)的一个扩展插件，现有QQ事件通知、群管、Pixiv、搜图搜番等功能
+Yenai-plugin是[Yunzai-Bot](https://gitee.com/Le-niao/Yunzai-Bot)的一个扩展插件
+
+现有以下功能
+
+- QQ事件通知
+- 更改Bot信息
+- 群管
+- Pixiv
+- 搜图搜番
+  - saucenao
+  - ascii2d
+  - trace.moe
+
